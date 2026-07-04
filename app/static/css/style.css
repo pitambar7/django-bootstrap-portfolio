@@ -1,0 +1,24 @@
+.new_navbar {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(to right, rgb(131, 48, 118), rgb(56, 56, 163)) !important; /* Added !important to override Bootstrap's bg-primary */
+}
+
+.new_img {
+    height: 600px; 
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+} /* Closed .new_img properly here */
+
+.about_img {
+    height: 400px;
+    width: 400px;
+    -webkit-box-shadow: 31px 18px 6px -4px rgba(0,0,0,0.75); /* Added missing dash */
+    -moz-box-shadow: 31px 18px 6px -4px rgba(0,0,0,0.75);
+    box-shadow: 31px 18px 6px -4px rgba(0,0,0,0.75);
+}
+.ho{
+   box-shadow:rgba(0,0,0,0.1)
+   border-redius 10px;
+}
+

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- bootstrap cdn link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+   <!-- navbar section start -->
+    <nav class="navbar navbar-expand-lg bg-primary new_navbar">
+  <div class="container">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact us</a>
+        </li>
+      </ul> <!-- बन्द हुन छुटेको ul ट्याग थपिएको -->
+    </div>
+  </div>
+</nav>
+<!-- navbar section end -->
+
+ <!-- carousel section start -->
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <img src="{% static 'images/bg2.jpg' %}" class="d-block w-100 new_img" alt="slide1">
+       <div class="carousel-caption top-0 mt-5 d-none d-md-block">
+        <h5 class="mt-3 text-uppercase fw-bold fs-4"><b class="text-danger fw-bolder fs-1">S</b>uccess is not always linear</h5>
+        <p class=" display-3 text-capitalize  fw-bolder">Feel the nature<b class="fs-2 fw-bolder " style="color:rgb(212, 178, 114)">.</b></p>
+        <button type="button" class="btn btn-outline-primary mt-4 px-3 py-1 rounded-4"data-bs-toggle="tooltip" data-bs-title="Explore more">Primary</button>
+      </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item active ">
+      <img src="{% static 'images/bg3.jpg' %}" class="d-block w-100 new_img" alt="slide2">
+       <div class="carousel-caption top-0 mt-5 d-none d-md-block">
+        <h5 class="mt-3 text-uppercase fw-bold fs-4"><b class="text-danger fw-bolder fs-1">D</b> esign. Code. Deliver.</h5>
+        
+        <p class=" display-5 text-capitalize  fw-bolder">Creating clean, responsive, and user-friendly web experiences.<b class="fs-2 fw-bolder " style="color:rgb(212, 178, 114)">.</b></p>
+                <button type="button" class="btn btn-outline-primary mt-4 px-3 py-1 rounded-4"data-bs-toggle="tooltip" data-bs-title="Explore more">Primary</button>
+      </div>
+    </div>
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+      <img src="{% static 'images/bg4.jpg' %}" class="d-block w-100 new_img" alt="slide3">
+      <div class="carousel-caption top-0 mt-5 d-none d-md-block">
+        <h5 class="mt-3 text-uppercase fw-bold fs-4"><b class="text-danger w-bolder fs-1">I</b>nnovative Engineering</h5>
+        <p class="display-5 text-capitalize  fw-bolder"> Code. Concept. Creation</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+  <!-- carousel section end -->
+
+  <!-- about section  start -->
+   <div class="About_us my-4">
+    <div class="About text-center">
+        <h1 class="text-danger fw-bolder">About us</h1>
+        <hr class="text-danger border-3 w-25 mx-auto">
+        <div class="container">
+            <div class="row align-items-center"> 
+  <!-- Left Column: Image -->
+  <div class="col-md-6"> 
+    <img src="{% static 'images/bg1.jpg' %}" alt="My Journey" class="img-fluid rounded-4 about_img"> 
+  </div>
+  
+  <!-- Right Column: Content -->
+  <div class="col-md-6 d-flex justify-content-center align-items-start flex-column"> 
+    <h1 class="text-success fw-bolder">My journey</h1> 
+    <p class="text-start">Every step you take shapes your unique path. Embrace the challenges, celebrate the small victories, and learn from every detour. Your journey is a powerful story of growth and resilience.</p> 
+    <button type="button" class="btn btn-outline-primary mt-4 px-3 py-1 rounded-4" data-bs-toggle="tooltip" data-bs-title="Explore more">Explore</button> 
+  </div> 
+</div>
+
+            </div>
+    
+            
+        </div>
+    </div>
+   </div>
+   <!-- about section  end -->
+    <!-- servises sectiion start -->
+    
+<div class="services_section my-5">
+  <h1 class="text-danger fw-bolder text-center">Services</h1>
+  <hr class="text-danger border-3 w-25 mx-auto mb-4">
+  
+  <div class="container">
+    <div class="card-group">
+  
+      <!-- Card 1: E-Commerce -->
+      <div class="card">
+        <!-- Make sure bg6.jpg exists inside your static/images/ directory -->
+        <img src="{% static 'images/bg6.jpg' %}" class="card-img-top" alt="E-Commerce Website Showcase" style="height: 200px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-bold">E-Commerce Platform</h5>
+          <p class="card-text text-muted">A full-stack online store built with React and Node.js. Features a secure shopping cart, user authentication, and payment gateways.</p>
+          <a href="#" class="btn btn-dark btn-sm mt-auto">View Project</a>
+        </div>
+      </div>
+
+      <!-- Card 2: Travel & Tourism -->
+      <div class="card">
+        <!-- Changed from unsplash.com to a direct working stock image file path -->
+        <img src="{% static 'images/bg5.jpg' %}" class="card-img-top" alt="Travel Website Showcase" style="height: 200px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-bold">Travel & Tourism Directory</h5>
+          <p class="card-text text-muted">A responsive web application designed for exploring travel destinations. Optimized for high-speed mobile performance and SEO.</p>
+          <a href="#" class="btn btn-dark btn-sm mt-auto">View Project</a>
+        </div>
+      </div>
+
+      <!-- Card 3: Fitness App -->
+      <div class="card">
+        <!-- Changed from unsplash.com to a direct working stock image file path -->
+        <img src="{% static 'images/bg7.jpg' %}" class="card-img-top" alt="Fitness Mobile Application Showcase" style="height: 200px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-bold">Fitness Tracker Mobile App</h5>
+          <p class="card-text text-muted">A cross-platform mobile application developed with Flutter. It tracks daily steps, calorie burn, and weekly workout progress.</p>
+          <a href="#" class="btn btn-dark btn-sm mt-auto">View Project</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- services section end -->
+
+ <!-- contact section start -->
+  <div class="container ">
+    <div class="row">
+      <div class="col">
+        <h1 class="Contact my-4 text-center text-danger fw-bold"> Join with us</h1>
+        <hr class=" text-danger border-3 w-25 mx-auto mb-4 ">
+        
+        <div class="container">
+          <div class="row">
+            <div class="col-4">
+              <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Full name</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Age</label>
+    <input type="number" class="form-control text-number" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Address</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+</form>
+</div>
+            <div class="col-4">
+              <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+</div>
+<div class="col-4">
+  <h1 class=""> Login with social media</h1>
+  
+  <button type="submit" class="btn btn-primary"><i class="fa-brands fa-facebook"></i>Facebook</button>
+  <button type="submit" class="btn btn-warning"><i class="fa-brands fa-google"></i>Google</button>
+</div>
+
+
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+      
+    </div>
+    
+  </div>
+
+  <!-- contact section end -->
+  
+   
+
+ 
+
+
+    <!--bootstrap cdn js link  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    </script>
+</body>
+</html>
